@@ -5,4 +5,4 @@ Supabase is our Database and Authentication/Authorization BaaS (Backend as a Ser
 - Supabase also provides Auth services
 
 Helpful Supabase Docs:
-- [User Management] (https://supabase.com/docs/guides/auth/managing-user-data)
+- [User Management](https://supabase.com/docs/guides/auth/managing-user-data)
