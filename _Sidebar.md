@@ -2,6 +2,7 @@
 
 Sprints
 * [Tech Stack](Sprint-1)
+  - [Clerk vs Supabase Auth](Clerk%vs%Supabase%Auth)
 * [Sprint 2](Sprint-2)
 * [Sprint 3](Sprint-3)
 * [Sprint 4](Sprint-4)
