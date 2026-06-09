@@ -17,4 +17,4 @@
 |---------------|-----------|-----------|------------|------------|
 | Clerk         | $340      | $740      | $1,240     | $2,740     |
 | Supabase Auth + MessageBird     | $136      | $685      | $1,370     | $3,424     |
-| Supabase Auth + Whatsapp (Twilio)     | $25      | $125      | $250    | $625     |
+| Supabase Auth + Twilio Whatsapp     | $25      | $125      | $250    | $625     |
