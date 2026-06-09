@@ -5,5 +5,5 @@ Supabase is our Database and Backend as a service (BaaS). Handling data storage 
 React is our front end JavaScript framework.
 
 ### Authentication ###
-_See [Clerk vs Supabase Auth](Clerk%vs%Supabase&Auth)_
+_See [[Clerk Vs. Supabase Auth]]_
 
