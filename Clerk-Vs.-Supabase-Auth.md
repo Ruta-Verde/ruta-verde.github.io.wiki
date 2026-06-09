@@ -7,7 +7,7 @@
 
 
 
-| Auth Provider/Messages per year (mpy) | 1,000 mpy | 5,000 mpy | 10,000 mpy | 25,000 mpy |
+| Auth Provider | 1,000 mpy | 5,000 mpy | 10,000 mpy | 25,000 mpy |
 |---------------|-----------|-----------|------------|------------|
 | Clerk         | $340      | $740      | $1,240     | $2,740     |
-
+mpy = messages per year
