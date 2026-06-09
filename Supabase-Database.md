@@ -1,1 +1,1 @@
-[Pic](.github/workflows/SupabaseSchema.png)
+![Supabase Schema](.github/SupabaseSchema.png)
