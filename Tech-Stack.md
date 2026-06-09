@@ -1,7 +1,7 @@
 ### Supabase ###
 Supabase is our Database and Backend as a service (BaaS). Handling data storage and server-side actions.
 * we
- * we
+  * we
 
 ### React ### 
 React is our front end JavaScript framework.
