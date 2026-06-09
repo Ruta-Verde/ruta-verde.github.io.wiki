@@ -2,4 +2,5 @@
 
 Sprints
 * [[Tech Stack]]
+  - [[Supabase Database]] 
   - [[Clerk Vs. Supabase Auth]]
