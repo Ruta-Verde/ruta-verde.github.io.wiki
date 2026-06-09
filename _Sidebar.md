@@ -1,7 +1,7 @@
 [Ruta Verde Wiki](Home)
 
 Sprints
-* [Tech Stack](Sprint-1)
+* [[Tech Stack]]
   - [[Clerk Vs. Supabase Auth]]
 * [Sprint 2](Sprint-2)
 * [Sprint 3](Sprint-3)
