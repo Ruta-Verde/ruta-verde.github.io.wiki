@@ -1,8 +1,10 @@
 ### Clerk ###
  * Cost
-   * User Storage and the API for up to 50,000 monthly active users (maus) (free). This includes signup by email and SSO.
-   * SMS functionality requires a Pro plan ($20/mo). And costs ($0.10/sms).
+   * User Storage and API: up to 50,000 monthly active users (free). This includes signup by email and SSO.
+   * SMS functionality: requires a Pro plan ($20/mo). Additional charge per otp sms ($0.10/sms).
+     * 1,000 messages per year (mpy) @ $340, 10,000 mpy @ $1,240, 25,000 mpy @ $2,740
    * _[Clerk Pricing](https://clerk.com/pricing)_
+
 
 
 
