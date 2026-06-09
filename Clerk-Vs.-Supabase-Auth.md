@@ -7,6 +7,7 @@
 ### Supabase Auth ###
  * Cost
    * SMS functionality: Charge per OTP sms [to Peru] ($0.13697/sms) via MessageBird. _[Message Bird pricing](https://bird.com/en-us/pricing/sms)
+   * Whatsapp functionality: Charge per OTP sms [to Peru] ($0.025/message) _Twilio Whatsapp pricing_
    * Email server: 3,000 emails per month for the first 12 months (free) then ($0.10 per 1,000 emails) via Amazon SES. _[Amazon CES pricing](https://aws.amazon.com/ses/pricing/)_
 
 
