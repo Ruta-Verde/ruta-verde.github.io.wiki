@@ -7,4 +7,7 @@ Sprints
 
 * [[ Pages ]]
   - [[Dashboard]]
+    - [[ Admin ]]
+    - [[ Event-Organizer ]]
     - [[ Volunteer ]]
+
