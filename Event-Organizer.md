@@ -1,5 +1,12 @@
 The dashboard for a user fulfilling an Event-Organizer role.
 
-An event organizer should be able to 
+An event organizer should have these features:
 
- - View [Events]
+ -Events
+   -Create Event
+   -View Events
+     -In-Progress Events
+     -Upcoming Events
+     -Past Events
+     -Drafts
+
